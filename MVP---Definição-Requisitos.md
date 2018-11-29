@@ -14,6 +14,7 @@ Sobre a Gestão das Turmas e Matrículas:
 > Visualização de todos alunos inscritos por Turma em tempo real
 > Acesso consolidado aos dados cadastrais dos alunos por turma
 > Histórico Consolidado de Cada Aluno (inscrições, transferências, pagamentos, cancelamentos, é ex-aluno?, etc)
+> Suspensão de turmas para matrícula automaticamente ao ser preenchidas todas as vagas
 
 OVERBOOKING - matrículas:
 > limite de vagas por turma
